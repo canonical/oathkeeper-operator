@@ -8,6 +8,13 @@
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://github.com/pre-commit/pre-commit)
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-%23FE5196.svg)](https://conventionalcommits.org)
 
+> [!WARNING]
+> **This charmed operator is no longer actively maintained.**
+>
+> It is incompatible with `kratos` revisions higher than `586`.
+>
+> Please check [Charmed OAuth2 Proxy](https://github.com/canonical/oauth2-proxy-k8s-operator) if you are looking for an equivalent solution.
+> 
 ## Description
 
 Python Operator for Ory Oathkeeper - a cloud native Identity & Access Proxy /
