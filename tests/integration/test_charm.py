@@ -276,7 +276,7 @@ def test_certificates_relation(juju: jubilant.Juju) -> None:
     """Test the TLS certificates relation."""
     juju.deploy(
         CA_CHARM,
-        channel="latest/stable",
+        channel="1/stable",
         trust=True,
     )
 
