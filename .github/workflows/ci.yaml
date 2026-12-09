@@ -25,4 +25,4 @@ jobs:
       charm-config-path: "/etc/config/oathkeeper/oathkeeper.yaml"
       use-charmcraftcache: false
       node-size: large
-      juju-channels: '["3.6/stable", "4.0/stable"]'
+      juju-channels: '["3.6/stable", "4/stable"]'
